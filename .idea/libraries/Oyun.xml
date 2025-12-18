@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="Oyun">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/Oyun.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
